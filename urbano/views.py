@@ -2,7 +2,10 @@ from django.contrib import messages
 from django.contrib.auth.decorators import login_required
 from django.contrib.auth import login
 from django.contrib.auth.forms import AuthenticationForm
+from django.db import connection
 from django.db.models import Count
+from django.http import JsonResponse
+from django.views.decorators.cache import never_cache
 from django.shortcuts import render, redirect, get_object_or_404
 from django.utils import timezone
 from .models import Request, Team, WorkOrder, ActivityLog
@@ -85,3 +88,14 @@ def order_create(request):
     form=WorkOrderForm(request.POST or None)
     if form.is_valid(): form.save(); messages.success(request,"Ordem de serviço criada."); return redirect("orders")
     return render(request,"urbano/form.html",{"form":form,"heading":"Nova ordem de serviço","eyebrow":"PLANEJAMENTO","back":"orders"})
+
+@never_cache
+def health(request):
+    """Verificação de saúde usada pelo indicador do topo: testa o banco de dados."""
+    try:
+        with connection.cursor() as cursor:
+            cursor.execute("SELECT 1")
+            cursor.fetchone()
+    except Exception:
+        return JsonResponse({"status": "degraded"}, status=503)
+    return JsonResponse({"status": "ok"})
