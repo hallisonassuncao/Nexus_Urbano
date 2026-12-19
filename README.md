@@ -312,7 +312,6 @@ Projeto acadêmico demonstrativo, desenvolvido para fins educacionais, estudos d
 
 Desenvolvedor Full Stack | Python | Django | JavaScript | Desenvolvimento Web
 
-Projeto desenvolvido para fins acadêmicos e composição de portfólio profissional.
 
 **GitHub:** [@hallisonassuncao](https://github.com/hallisonassuncao)
 
