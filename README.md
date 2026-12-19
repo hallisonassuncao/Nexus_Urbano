@@ -33,6 +33,28 @@ O sistema foi desenvolvido com foco em usabilidade, organização das informaç�
 - Disponibilizar indicadores para acompanhamento gerencial.
 - Melhorar a visualização das atividades operacionais.
 
+## 📸 Capturas de Tela
+
+### 🔐 Tela de login
+<p align="center">
+  <img src="docs/screenshots/01-login.png" alt="Tela de login do Nexus Urbano" width="900" />
+</p>
+
+### 📊 Dashboard
+<p align="center">
+  <img src="docs/screenshots/02-dashboard.png" alt="Dashboard com indicadores e visão geral da operação" width="900" />
+</p>
+
+### 👥 Equipes
+<p align="center">
+  <img src="docs/screenshots/03-equipes.png" alt="Listagem de equipes operacionais" width="900" />
+</p>
+
+### 🛠️ Ordens de serviço
+<p align="center">
+  <img src="docs/screenshots/04-ordens-de-servico.png" alt="Listagem de ordens de serviço" width="900" />
+</p>
+
 ## 🚀 Funcionalidades
 
 ### 📊 Dashboard Gerencial
@@ -121,6 +143,9 @@ NexusUrbano/
 ├── static/
 │   ├── css/
 │   └── js/
+│
+├── docs/
+│   └── screenshots/
 │
 ├── requirements.txt
 ├── manage.py
