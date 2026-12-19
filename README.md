@@ -112,7 +112,7 @@ O sistema foi desenvolvido com foco em usabilidade, organização das informaç�
 ## 📂 Estrutura do Projeto
 
 ```text
-NexusUrbano/
+Nexus_Urbano/
 │
 ├── config/
 │   ├── settings.py
@@ -133,22 +133,28 @@ NexusUrbano/
 │
 ├── templates/
 │   ├── base.html
-│   ├── login.html
-│   ├── dashboard.html
-│   ├── demandas.html
-│   ├── equipes.html
-│   ├── ordens.html
-│   └── ...
+│   ├── registration/
+│   │   └── login.html
+│   └── urbano/
+│       ├── dashboard.html
+│       ├── requests.html
+│       ├── teams.html
+│       ├── orders.html
+│       ├── form.html
+│       └── confirm_delete.html
 │
 ├── static/
 │   ├── css/
+│   │   └── app.css
 │   └── js/
+│       └── app.js
 │
 ├── docs/
 │   └── screenshots/
 │
 ├── requirements.txt
 ├── manage.py
+├── LICENSE
 └── README.md
 ```
 
@@ -164,13 +170,13 @@ NexusUrbano/
 **1. Clone o repositório**
 
 ```powershell
-git clone https://github.com/SEU-USUARIO/NexusUrbano.git
+git clone https://github.com/hallisonassuncao/Nexus_Urbano.git
 ```
 
 **2. Entre na pasta do projeto**
 
 ```powershell
-cd NexusUrbano
+cd Nexus_Urbano
 ```
 
 **3. Crie o ambiente virtual**
@@ -191,10 +197,9 @@ py -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-**6. Crie as migrações e configure o banco**
+**6. Aplique as migrações e configure o banco**
 
 ```powershell
-python manage.py makemigrations urbano
 python manage.py migrate
 ```
 
@@ -299,6 +304,10 @@ Projeto desenvolvido com foco em:
 
 Projeto acadêmico demonstrativo, desenvolvido para fins educacionais.
 
+Distribuído sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
+
+© 2026 Hallison Assunção
+
 ---
 
 <p align="center">
@@ -311,7 +320,6 @@ Projeto acadêmico demonstrativo, desenvolvido para fins educacionais.
 **Hallison Assunção**
 
 Desenvolvedor Full Stack | Python | Django | JavaScript | Desenvolvimento Web
-
 
 **GitHub:** [@hallisonassuncao](https://github.com/hallisonassuncao)
 
