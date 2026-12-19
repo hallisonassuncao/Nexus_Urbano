@@ -1,0 +1,15 @@
+{% load static %}
+<!DOCTYPE html><html lang="pt-br"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>{% block title %}Nexus Urbano{% endblock %}</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="{% static 'css/app.css' %}"></head>
+<body><div class="app-shell">
+<aside class="sidebar" id="sidebar"><a class="brand" href="{% url 'dashboard' %}"><span class="brand-mark">N</span><span><b>NEXUS</b><small>URBANO <i>•</i> INTELLIGENCE</small></span></a>
+<div class="workspace"><span class="workspace-dot"></span><span>Central de operações</span><span class="chevron">⌄</span></div>
+<div class="nav-label">VISÃO GERAL</div><nav>
+<a class="nav-link {% if request.resolver_match.url_name == 'dashboard' %}active{% endif %}" href="{% url 'dashboard' %}"><span class="nav-icon">◫</span> Dashboard</a>
+<div class="nav-label">OPERAÇÃO</div>
+<a class="nav-link {% if 'request' in request.resolver_match.url_name|default:'' %}active{% endif %}" href="{% url 'requests' %}"><span class="nav-icon">⌑</span> Demandas urbanas <span class="nav-count">01</span></a>
+<a class="nav-link {% if 'team' in request.resolver_match.url_name|default:'' %}active{% endif %}" href="{% url 'teams' %}"><span class="nav-icon">♧</span> Equipes</a>
+<a class="nav-link {% if 'order' in request.resolver_match.url_name|default:'' %}active{% endif %}" href="{% url 'orders' %}"><span class="nav-icon">▤</span> Ordens de serviço</a>
+<div class="nav-label">SISTEMA</div><a class="nav-link" href="/admin/"><span class="nav-icon">⚙</span> Administração</a>
+</nav><div class="sidebar-bottom"><div class="help-card"><span class="help-icon">✦</span><b>Precisa de ajuda?</b><p>Acesse o painel administrativo para gerenciar sua operação.</p><a href="/admin/">Acessar painel ↗</a></div><div class="user-mini"><div class="avatar">{{ request.user.username|slice:":1"|upper }}</div><div class="user-meta"><b>{{ request.user.get_full_name|default:request.user.username }}</b><small>Administrador</small></div><a class="logout" href="{% url 'logout' %}" title="Sair">↗</a></div></div>
+</aside><main class="main-area"><header class="topbar"><button class="menu-toggle" id="menuToggle">☰</button><div class="crumb">Nexus Urbano <span>/</span> {% block breadcrumb %}Dashboard{% endblock %}</div><div class="top-actions"><span class="live"><i></i> SISTEMA OPERACIONAL</span><button class="icon-btn" title="Notificações">♧<em></em></button><div class="top-avatar">{{ request.user.username|slice:":1"|upper }}</div></div></header>
+<section class="page-content">{% if messages %}{% for message in messages %}<div class="alert">{{ message }}</div>{% endfor %}{% endif %}{% block content %}{% endblock %}<footer>© 2026 NEXUS URBANO <span>PLATAFORMA DE INTELIGÊNCIA E GESTÃO URBANA</span></footer></section></main></div><script src="{% static 'js/app.js' %}"></script>{% block scripts %}{% endblock %}</body></html>

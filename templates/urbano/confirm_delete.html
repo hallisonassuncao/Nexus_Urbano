@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<div class="panel form-panel"><h2>Excluir demanda?</h2><p>Confirma a exclusão de <b>{{ item.protocol }}</b> — {{ item.title }}?</p><form method="post">{% csrf_token %}<a class="btn btn-secondary" href="{% url 'requests' %}">Cancelar</a> <button class="btn btn-danger" type="submit">Confirmar exclusão</button></form></div>{% endblock %}
