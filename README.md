@@ -283,7 +283,7 @@ Projeto acadêmico demonstrativo, desenvolvido para fins educacionais, estudos d
 
 ## 👨‍💻 Desenvolvedor
 
-**Hallison Assunção Costa**
+**Hallison Assunção**
 
 Desenvolvedor Full Stack | Python | Django | JavaScript | Desenvolvimento Web
 
@@ -294,7 +294,7 @@ Projeto desenvolvido para fins acadêmicos e composição de portfólio profissi
 ---
 
 <p align="center">
-  Desenvolvido por <strong>Hallison Assunção Costa</strong> 🚀
+  Desenvolvido por <strong>Hallison Assunção</strong> 🚀
   <br>
   <strong>NEXUS URBANO</strong> — Tecnologia, organização e inteligência a serviço da gestão urbana.
 </p>
