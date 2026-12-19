@@ -297,7 +297,7 @@ Projeto desenvolvido com foco em:
 
 ## 📄 Licença e Finalidade
 
-Projeto acadêmico demonstrativo, desenvolvido para fins educacionais, estudos de desenvolvimento de software e apresentação em portfólio.
+Projeto acadêmico demonstrativo, desenvolvido para fins educacionais.
 
 ---
 
