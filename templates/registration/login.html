@@ -1,1 +1,48 @@
-{% load static %}<!DOCTYPE html><html lang="pt-br"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Entrar · Nexus Urbano</title><link rel="stylesheet" href="{% static 'css/app.css' %}"></head><body class="login-body"><div class="login-wrap"><div class="login-brand"><span class="brand-mark">N</span><div><b>NEXUS</b><small>URBANO • INTELLIGENCE</small></div></div><div class="login-card"><div class="eyebrow">AMBIENTE SEGURO</div><h1>Bem-vindo<br>de volta.</h1><p>Entre para acessar o centro de operações urbanas.</p><form method="post">{% csrf_token %}{% if form.errors %}<div class="alert">Usuário ou senha inválidos.</div>{% endif %}<label>Usuário</label>{{ form.username }}<label>Senha</label>{{ form.password }}<button class="btn btn-primary btn-full" type="submit">Acessar plataforma <span>→</span></button></form><div class="login-foot">NEXUS URBANO · GESTÃO INTELIGENTE</div></div></div></body></html>
+{% load static %}<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Entrar · Nexus Urbano</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{% static 'css/app.css' %}">
+</head>
+<body class="login-body">
+<div class="login-layout">
+
+  <section class="login-hero">
+    <div class="login-brand"><span class="brand-mark">N</span><div><b>NEXUS</b><small>URBANO • INTELLIGENCE</small></div></div>
+
+    <div class="hero-copy">
+      <span class="hero-eyebrow"><i></i> PLATAFORMA DE GESTÃO URBANA</span>
+      <h2>Cidades mais organizadas começam com <em>decisões bem informadas.</em></h2>
+      <p>Centralize demandas, coordene equipes e acompanhe cada ordem de serviço em um só lugar, do primeiro registro até a entrega final.</p>
+      <ul class="hero-points">
+        <li>Demandas urbanas com prioridade e status</li>
+        <li>Equipes organizadas por especialidade</li>
+        <li>Ordens de serviço acompanhadas até a conclusão</li>
+      </ul>
+    </div>
+
+    <div class="hero-foot">© 2026 NEXUS URBANO</div>
+  </section>
+
+  <div class="login-wrap">
+    <div class="login-card">
+      <div class="eyebrow">AMBIENTE SEGURO</div>
+      <h1>Bem-vindo<br>de volta.</h1>
+      <p>Entre para acessar o centro de operações urbanas.</p>
+      <form method="post">{% csrf_token %}
+        {% if form.errors %}<div class="alert">Usuário ou senha inválidos.</div>{% endif %}
+        <label>Usuário</label>{{ form.username }}
+        <label>Senha</label>{{ form.password }}
+        <button class="btn btn-primary btn-full" type="submit">Acessar plataforma <span>→</span></button>
+      </form>
+      <div class="login-foot">NEXUS URBANO · GESTÃO INTELIGENTE</div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
