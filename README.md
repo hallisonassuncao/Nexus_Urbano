@@ -310,10 +310,6 @@ Distribuído sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE) para mais
 
 ---
 
-<p align="center">
-  <strong>NEXUS URBANO</strong><br>
-  Tecnologia, organização e inteligência a serviço da gestão urbana.
-</p>
 
 ## 👨‍💻 Desenvolvedor
 
